@@ -11,6 +11,7 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+    <title>Parrots Photos</title>
 </svelte:head>
 
 <Sidebar items={routes} tabPosition="top" tabOptions>
