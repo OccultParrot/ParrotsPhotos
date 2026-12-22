@@ -9,14 +9,6 @@
     let { children } = $props();
 </script>
 
-{#snippet home()}
-    <a href="/" class="text-[var(--text-primary)]">Home</a>
-{/snippet}
-
-{#snippet gallery()}
-    <a href="/gallery" class="text-[var(--text-primary)]">Gallery</a>
-{/snippet}
-
 <svelte:head>
 	<link rel="icon" href={favicon} />
 </svelte:head>
