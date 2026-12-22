@@ -2,8 +2,7 @@
 	import './layout.css';
 	import favicon from '#lib/assets/favicon.svg';
 	import {routes} from '#lib/config.ts';
-	import type { LayoutProps } from './$types';
-
+    
 	import Sidebar from '#lib/components/sidebar.svelte';
 
     let { children } = $props();
