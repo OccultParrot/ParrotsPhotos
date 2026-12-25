@@ -1,6 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Oldenburg&display=swap');
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
+
 
 
 /* https://coolors.co/palette/ede0d4-e6ccb2-ddb892-b08968-7f5539-9c6644 */
@@ -11,4 +13,5 @@
     --text-secondary: #9c6644; /* sixth */
     --light: #ddb892; /* third */
     --dark: #7f5539; /* fifth */
+    --font-oldenburg: "Oldenburg", sans-serif;
 }
